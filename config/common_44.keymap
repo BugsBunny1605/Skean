@@ -14,6 +14,33 @@
 #define RSE 2
 #define ADJ 3
 #define AAA 4
+#define BBB 5
+#define CCC 6
+#define DDD 7
+#define EEE 8
+#define FFF 9
+#define GGG 10
+#define HHH 11
+#define III 12
+#define JJJ 13
+#define KKK 14
+#define LLL 15
+#define MMM 16
+#define NNN 17
+#define OOO 18
+#define PPP 19
+#define QQQ 20
+#define RRR 21
+#define SSS 22
+#define TTT 23
+#define UUU 24
+#define VVV 25
+#define WWW 26
+#define XXX 27
+#define YYY 28
+#define ZZZ 29
+#define L111 30
+#define L222 31
 
 &lt { quick-tap-ms = <200>; };
 &mt { quick-tap-ms = <200>; };
@@ -99,6 +126,276 @@
               &none &none &none &kp UP &none &none                       &none &none &kp UP &none &none &none
               &none &none &kp LEFT &kp DOWN &kp RIGHT &none              &none &kp LEFT &kp DOWN &kp RIGHT &none &none
                                    &none &none &none                     &none &none &none
+                        >;
+                };
+
+                bbb_layer {
+                        display-name = "BBB";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                ccc_layer {
+                        display-name = "CCC";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                ddd_layer {
+                        display-name = "DDD";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                eee_layer {
+                        display-name = "EEE";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                fff_layer {
+                        display-name = "FFF";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                ggg_layer {
+                        display-name = "GGG";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                hhh_layer {
+                        display-name = "HHH";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                iii_layer {
+                        display-name = "III";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                jjj_layer {
+                        display-name = "JJJ";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                kkk_layer {
+                        display-name = "KKK";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                lll_layer {
+                        display-name = "LLL";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                mmm_layer {
+                        display-name = "MMM";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                nnn_layer {
+                        display-name = "NNN";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                ooo_layer {
+                        display-name = "OOO";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                ppp_layer {
+                        display-name = "PPP";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                qqq_layer {
+                        display-name = "QQQ";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                rrr_layer {
+                        display-name = "RRR";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                sss_layer {
+                        display-name = "SSS";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                ttt_layer {
+                        display-name = "TTT";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                uuu_layer {
+                        display-name = "UUU";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                vvv_layer {
+                        display-name = "VVV";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                www_layer {
+                        display-name = "WWW";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                xxx_layer {
+                        display-name = "XXX";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                yyy_layer {
+                        display-name = "YYY";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                zzz_layer {
+                        display-name = "ZZZ";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                l111_layer {
+                        display-name = "111";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
+                        >;
+                };
+
+                l222_layer {
+                        display-name = "222";
+                        bindings = <
+   &none &none &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+              &none &none &none &none &none &none &none &none &none &none &none &none
+                                   &none &none &none &none &none &none
                         >;
                 };
         };
